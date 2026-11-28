@@ -79,5 +79,8 @@ F9을 3번 누르니 `00401790`으로 이동되었습니다.
 00401654 | 8D45 A8                  | lea eax,dword ptr ss:[ebp-58]           |
 00401657 | 894424 04                | mov dword ptr ss:[esp+4],eax            | [esp+04]:"1..5 = 15"
 0040165B | C70424 00000000          | mov dword ptr ss:[esp],0                |
-00401662 | A1 68424100              | mov eax,dword ptr ds:[<MessageBoxA>]    | eax:"1..5 = 15"
+00401662 | A1 68424100              | mov eax,dword ptr ds:[<MessageBoxA>]    | eax:"1..5 = 15"  
 ```
+
+<img src="./files/image.png width="600" style="margin-left: 30px;border-radius: 12px;" />
+
