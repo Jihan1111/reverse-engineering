@@ -26,7 +26,7 @@ F9을 3번 누르니 `00401790`으로 이동되었습니다.
 <img src="../.github/assets/image copy 6.png" width="600" style="margin-left: 30px;border-radius: 12px;" />  
 
 이 화면에서 수십분을 멍하니 보고있다가 이상한 주석을 보았습니다.  
-004015AF | C70424 44004100          | mov dword ptr ss:[esp],sum.410044       | [esp]:RtlIsCurrentThreadAttachExempt+1259, 410044:"Enter N: "  
+`004015AF | C70424 44004100          | mov dword ptr ss:[esp],sum.410044       | [esp]:RtlIsCurrentThreadAttachExempt+1259, 410044:"Enter N: "  `
 여기서 Enter N:이라는 점에 집중했는데 이 부분은 아까 터미널에서 입력을 받을떄 보이던 글자였습니다.  
 이 뜻은 저 문구를 지금 로딩함으로 써 그 아레줄이 메인 소스코드가 되는 확률이 있습니다.  
 실제로 스텍에 이렇개 들어간 모습을 확인했습니다.  
