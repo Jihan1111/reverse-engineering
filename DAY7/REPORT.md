@@ -82,5 +82,5 @@ F9을 3번 누르니 `00401790`으로 이동되었습니다.
 00401662 | A1 68424100              | mov eax,dword ptr ds:[<MessageBoxA>]    | eax:"1..5 = 15"  
 ```
 
-<img src="./files/image.png width="600" style="margin-left: 30px;border-radius: 12px;" />
+<img src="../DAY7/files/image.png" width="700" style="margin-left: 30px;border-radius: 12px;" />
 
